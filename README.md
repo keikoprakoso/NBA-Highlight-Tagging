@@ -1,18 +1,18 @@
-# 🏀 Basketball Highlight Detection Pipeline
+#  Basketball Highlight Detection Pipeline
 
 An advanced, fully offline computer vision pipeline that automatically extracts structured basketball game highlights from raw NBA broadcast footage. This project combines multiple modern CV techniques to detect high-impact actions such as dunks and three-point shots.
 
-## 🎯 Features
+##  Features
 
-- **🎥 Video Processing**: Extract frames from NBA broadcast videos
-- **👥 Player Detection**: YOLOv8-based player detection with bounding boxes
-- **🦴 Pose Estimation**: TensorFlow MoveNet pose estimation (with mock data fallback)
-- **🏀 Action Classification**: Rule-based detection of dunks and three-point shots
-- **✂️ Highlight Cutting**: Automatic generation of highlight video clips
-- **📊 Structured Output**: JSON metadata and organized file structure
-- **🔧 Modular Design**: Independent, interchangeable pipeline components
+- **Video Processing**: Extract frames from NBA broadcast videos
+- **Player Detection**: YOLOv8-based player detection with bounding boxes
+- **Pose Estimation**: TensorFlow MoveNet pose estimation (with mock data fallback)
+- **Action Classification**: Rule-based detection of dunks and three-point shots
+- **✂Highlight Cutting**: Automatic generation of highlight video clips
+- **Structured Output**: JSON metadata and organized file structure
+- **Modular Design**: Independent, interchangeable pipeline components
 
-## 📋 Requirements
+##  Requirements
 
 - Python 3.8+
 - OpenCV
@@ -21,7 +21,7 @@ An advanced, fully offline computer vision pipeline that automatically extracts 
 - MoviePy
 - NumPy, Pandas, Matplotlib
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Clone the Repository
 ```bash
@@ -92,7 +92,7 @@ basketball-highlight-detection/
 - **Pose Data**: `output/pose/[video_name]/` - Pose estimation results
 - **Metadata**: `output/action_classifications/` - Action detection metadata
 
-## ⚙️ Configuration
+## Configuration
 
 Edit `config.py` to customize pipeline behavior:
 
@@ -112,7 +112,7 @@ MIN_CLIP_DURATION = 1.0  # Minimum clip duration in seconds
 MAX_CLIP_DURATION = 5.0  # Maximum clip duration in seconds
 ```
 
-## 🔧 Usage Examples
+## Usage Examples
 
 ### Run Full Pipeline
 ```bash
@@ -139,17 +139,17 @@ from src.action_classifier import classify_actions_from_poses
 classify_actions_from_poses('output/pose/video_name', 'output/frames/video_name/frame_metadata.json')
 ```
 
-## 📊 Current Results
+## Current Results
 
 **Pipeline Successfully Completed:**
-- ✅ **Frames processed**: 16,671 total frames
-- ✅ **Frames extracted**: 556 frames (1 per second)
-- ✅ **Players detected**: 2,537 total players
-- ✅ **Mock poses created**: 556 pose files
-- ✅ **Actions detected**: 0 (no basketball actions in test video)
-- ✅ **Highlight clips**: 0 (no actions to clip)
+- **Frames processed**: 16,671 total frames
+- **Frames extracted**: 556 frames (1 per second)
+- *Players detected**: 2,537 total players
+- **Mock poses created**: 556 pose files
+- **Actions detected**: 0 (no basketball actions in test video)
+- **Highlight clips**: 0 (no actions to clip)
 
-## 🛠️ Customization
+## Customization
 
 ### Add New Action Types
 Edit `src/action_classifier.py` to add detection rules for:
@@ -165,7 +165,7 @@ Replace mock pose data in `working_pipeline.py` with real MoveNet integration.
 ### Adjust Detection Sensitivity
 Lower thresholds in `config.py` for more sensitive action detection.
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -177,20 +177,3 @@ Lower thresholds in `config.py` for more sensitive action detection.
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
-
-- **YOLOv8**: Ultralytics for object detection
-- **MoveNet**: TensorFlow for pose estimation
-- **OpenCV**: Computer vision processing
-- **MoviePy**: Video editing and manipulation
-
-## 📞 Support
-
-If you encounter any issues or have questions:
-1. Check the [Issues](https://github.com/yourusername/basketball-highlight-detection/issues) page
-2. Create a new issue with detailed information
-3. Include video samples and error logs
-
----
-
-**Made with ❤️ for basketball analytics and computer vision enthusiasts** # NBA-Highlight-Tagging
