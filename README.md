@@ -8,7 +8,7 @@ An advanced, fully offline computer vision pipeline that automatically extracts 
 - **Player Detection**: YOLOv8-based player detection with bounding boxes
 - **Pose Estimation**: TensorFlow MoveNet pose estimation (with mock data fallback)
 - **Action Classification**: Rule-based detection of dunks and three-point shots
-- **✂Highlight Cutting**: Automatic generation of highlight video clips
+- **Highlight Cutting**: Automatic generation of highlight video clips
 - **Structured Output**: JSON metadata and organized file structure
 - **Modular Design**: Independent, interchangeable pipeline components
 
@@ -80,7 +80,7 @@ basketball-highlight-detection/
 └── working_pipeline.py              # Working demo version
 ```
 
-## 🎥 Output Locations
+## Output Locations
 
 ### Video Highlights
 - **Location**: `output/highlight_clips/[video_name]/`
