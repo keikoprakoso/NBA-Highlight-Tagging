@@ -193,4 +193,4 @@ If you encounter any issues or have questions:
 
 ---
 
-**Made with ❤️ for basketball analytics and computer vision enthusiasts** 
+**Made with ❤️ for basketball analytics and computer vision enthusiasts** # NBA-Highlight-Tagging
