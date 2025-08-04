@@ -21,34 +21,6 @@ An advanced, fully offline computer vision pipeline that automatically extracts 
 - MoviePy
 - NumPy, Pandas, Matplotlib
 
-## Quick Start
-
-### 1. Clone the Repository
-```bash
-git clone https://github.com/yourusername/basketball-highlight-detection.git
-cd basketball-highlight-detection
-```
-
-### 2. Install Dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 3. Add Your Video
-Place your NBA video file in the `input_videos/` directory:
-```bash
-cp your_video.mp4 input_videos/
-```
-
-### 4. Run the Pipeline
-```bash
-# Run working demo (recommended)
-python3 working_pipeline.py
-
-# Or run full pipeline
-python3 run_pipeline.py
-```
-
 ## 📁 Project Structure
 
 ```
@@ -91,26 +63,6 @@ basketball-highlight-detection/
 - **Detections**: `output/detections/[video_name]/` - Player detection overlays
 - **Pose Data**: `output/pose/[video_name]/` - Pose estimation results
 - **Metadata**: `output/action_classifications/` - Action detection metadata
-
-## Configuration
-
-Edit `config.py` to customize pipeline behavior:
-
-```python
-# Video processing
-FRAME_SAMPLE_RATE = 30  # Extract every 30th frame (1 per second)
-
-# Detection settings
-CONFIDENCE_THRESHOLD = 0.5  # YOLOv8 confidence threshold
-
-# Action classification
-DUNK_WRIST_HEIGHT_THRESHOLD = 0.7  # Dunk detection sensitivity
-THREE_POINT_WRIST_HEIGHT_THRESHOLD = 0.6  # Three-point detection sensitivity
-
-# Highlight clips
-MIN_CLIP_DURATION = 1.0  # Minimum clip duration in seconds
-MAX_CLIP_DURATION = 5.0  # Maximum clip duration in seconds
-```
 
 ## Usage Examples
 
@@ -164,14 +116,6 @@ Replace mock pose data in `working_pipeline.py` with real MoveNet integration.
 
 ### Adjust Detection Sensitivity
 Lower thresholds in `config.py` for more sensitive action detection.
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
 
 ## 📝 License
 
